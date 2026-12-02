@@ -32,6 +32,7 @@ AI Directories
 - [Pugin](https://pugin.ai/) - Discover AI Plugins
 - [Stratup.ai](https://stratup.ai/) - AI-Powered Startup Ideas and Tools to Fuel Your Entrepreneurial Journey
 - [Toolify.ai](https://www.toolify.ai/) - Best AI Companies and Tools, Auto Updated Daily By ChatGPT
+- [ToolWorthy](https://www.toolworthy.ai/) - AI software discovery directory with pricing comparisons, alternatives, and industry guides.
 - [Top AI Tools Hub](https://www.topaitoolshub.com/) - 
 - [TopAI.tools](https://topai.tools/) - Discover the best AI tools Everyday
 - [Tool Pilot](https://www.toolpilot.ai) - Navigate the World of AI Tools
