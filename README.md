@@ -5,6 +5,8 @@ A curated list of awesome directories in various fields. Feel free to add yours.
 
 
 - [Artificial Intelligence](#ai-directories)
+- [Ecommerce Directories](#ecommerce-directories)
+
 
 AI Directories
 ---------------
@@ -41,5 +43,11 @@ Tools
 ------
 
 - [Productivity Directory](https://productivity.directory) - List of top Productivity tools, books, podcasts and products
+
+
+
+## Ecommerce Directories
+
+- [FBA Prep List](https://fbapreplist.com/) - Free directory of 352 US Amazon FBA prep centers, searchable by state and service.
 
 
