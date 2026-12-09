@@ -31,6 +31,7 @@ AI Directories
 - [PoweredbyAI](https://poweredbyai.app) - AI TOOLS & PROMPTS!
 - [Pugin](https://pugin.ai/) - Discover AI Plugins
 - [Stratup.ai](https://stratup.ai/) - AI-Powered Startup Ideas and Tools to Fuel Your Entrepreneurial Journey
+- [Taskade Genesis](https://www.taskade.com/ai/startups) - Turn one prompt into a working app. New subscribers: type code CYBER on the payment page at https://www.taskade.com/pricing for 30% off the first year of a yearly plan (ends December 31, 2026, 11:59 PM Pacific).
 - [Toolify.ai](https://www.toolify.ai/) - Best AI Companies and Tools, Auto Updated Daily By ChatGPT
 - [Top AI Tools Hub](https://www.topaitoolshub.com/) - 
 - [TopAI.tools](https://topai.tools/) - Discover the best AI tools Everyday
