@@ -42,4 +42,7 @@ Tools
 
 - [Productivity Directory](https://productivity.directory) - List of top Productivity tools, books, podcasts and products
 
+Games & Puzzles
+---------------
 
+- [DleCentral](https://dlecentral.com/) - Discover 100+ curated daily dle and browser puzzle games across word, math, geography, trivia, history, music, and logic categories.
