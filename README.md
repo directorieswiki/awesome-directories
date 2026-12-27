@@ -41,5 +41,4 @@ Tools
 ------
 
 - [Productivity Directory](https://productivity.directory) - List of top Productivity tools, books, podcasts and products
-
-
+- [RankInPublic](https://rankinpublic.xyz/agents) - Curated SaaS & AI product directory and weekly tournament launchpad (DR 55) with a keyless Agent API (`/api/agent/submit`, `/llms.txt`).
